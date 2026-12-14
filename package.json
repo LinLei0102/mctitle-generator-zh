@@ -1,0 +1,14 @@
+{
+  "name": "mctitle-generator-zh",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Minecraft Title Generator 界面汉化用户脚本（Tampermonkey / ScriptCat）",
+  "scripts": {
+    "build": "node src/build.cjs"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LinLei0102/mctitle-generator-zh.git"
+  }
+}

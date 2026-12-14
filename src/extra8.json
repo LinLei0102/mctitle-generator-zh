@@ -1,0 +1,17 @@
+{
+ "Tiling": "平铺",
+ "X offset": "X 偏移",
+ "Y offset": "Y 偏移",
+ "Random rotations": "随机旋转",
+ "Random mirroring": "随机镜像",
+ "Tile the edges": "平铺边缘",
+ "Repeats the texture on the top, bottom, side and inner faces": "在顶面、底面、侧面和内侧面上重复该贴图",
+ "Starts the texture again from the left of every character": "让贴图从每个字符的左侧重新开始",
+ "Minecraft version": "Minecraft 版本",
+ "Releases": "正式版",
+ "Snapshots": "快照",
+ "Search versions": "搜索版本",
+ "Latest": "最新",
+ "Premade": "成品",
+ "Custom": "自定义"
+}
