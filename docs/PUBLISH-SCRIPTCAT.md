@@ -1,5 +1,10 @@
 # 上架脚本猫（ScriptCat）
 
+> **已上架**：脚本 ID **9622** · https://scriptcat.org/zh-CN/script-show-page/9622
+> 一键安装：`https://scriptcat.org/scripts/code/9622/mctitle-zh.user.js`
+> 自动同步已打通：仓库 push → Webhook(200) → 商店条目版本跟随（实测 1.1.1 → 1.1.2 生效）。
+> 下面保留完整操作记录，便于以后换号 / 重建时照做。
+
 > 结论先说：仓库里配的 **Webhook 只负责「自动更新」，不负责首次建条目**。要让它生效，得先在脚本猫有一个脚本条目，并把它的「更新 URL」指向本仓库的 dist 文件。
 
 ## 机制

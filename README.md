@@ -1,7 +1,7 @@
 # Minecraft Title Generator 汉化 · mctitle-zh
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![ScriptCat](https://img.shields.io/badge/%F0%9F%90%B1-ScriptCat-0aa)](https://scriptcat.org/)
+[![ScriptCat 脚本猫](https://img.shields.io/badge/%F0%9F%90%B1-%E8%84%9A%E6%9C%AC%E7%8C%AB-%E5%B7%B2%E4%B8%8A%E6%9E%B6-0aa)](https://scriptcat.org/zh-CN/script-show-page/9622)
 [![Tampermonkey](https://img.shields.io/badge/Tampermonkey-ok-blue)](https://www.tampermonkey.net/)
 
 给 [mctitlegenerator.com](https://mctitlegenerator.com/) 做界面中文化的用户脚本：纯 DOM 覆盖层，不动网站任何文件，**Alt+Z 随时切回英文**。
@@ -16,7 +16,9 @@
 
 | 线路 | 链接 |
 |---|---|
-| 国内镜像（推荐） | `https://ghproxy.net/https://raw.githubusercontent.com/LinLei0102/mctitle-generator-zh/main/dist/mctitle-zh.user.js` |
+| **脚本猫脚本页（推荐）** | https://scriptcat.org/zh-CN/script-show-page/9622 |
+| 脚本猫一键安装 | `https://scriptcat.org/scripts/code/9622/mctitle-zh.user.js` |
+| 国内镜像 | `https://ghproxy.net/https://raw.githubusercontent.com/LinLei0102/mctitle-generator-zh/main/dist/mctitle-zh.user.js` |
 | GitHub Raw | `https://raw.githubusercontent.com/LinLei0102/mctitle-generator-zh/main/dist/mctitle-zh.user.js` |
 | jsDelivr | `https://cdn.jsdelivr.net/gh/LinLei0102/mctitle-generator-zh@main/dist/mctitle-zh.user.js` |
 | 版本锁定（v1.1.0） | [Releases](https://github.com/LinLei0102/mctitle-generator-zh/releases/latest) 里的 `mctitle-zh.user.js` |
@@ -25,7 +27,7 @@
 
 **Tampermonkey / Violentmonkey**：同样点上面的链接直接安装，或把 [dist/mctitle-zh.user.js](dist/mctitle-zh.user.js) 全文粘进「新建脚本」。
 
-脚本带 `@updateURL` / `@downloadURL`，指向仓库 main 分支的 dist 文件，之后词条更新可以自动检查升级。
+脚本带 `@updateURL` / `@downloadURL`，指向仓库 main 分支的 dist 文件；脚本猫这边还接了仓库 Webhook，push 后商店条目会自动同步新版本（见 [docs/PUBLISH-SCRIPTCAT.md](docs/PUBLISH-SCRIPTCAT.md)）。
 
 **只想看一眼效果**：打开网站 → F12 → Console → 粘入脚本全文 → 回车（刷新即失效）。
 

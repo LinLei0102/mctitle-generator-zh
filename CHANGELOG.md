@@ -1,5 +1,10 @@
 # 更新日志
 
+## v1.1.2
+
+- 上架脚本猫商店：脚本 ID 9622（https://scriptcat.org/zh-CN/script-show-page/9622）。
+- 绑定「更新 URL」+ Webhook 自动同步，push 即更新版本。
+
 ## v1.1.1
 
 - 上架脚本猫（ScriptCat）：仓库接入 ScriptCat Webhook，push 即同步脚本。
