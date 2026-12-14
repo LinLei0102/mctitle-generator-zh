@@ -2,7 +2,7 @@
 // @name         Minecraft Title Generator 汉化
 // @name:en      Minecraft Title Generator Chinese
 // @namespace    https://github.com/LinLei0102/mctitle-generator-zh
-// @version      1.1.1
+// @version      1.1.2
 // @description  mctitlegenerator.com 界面中文化（DOM 覆盖层，随时可切回英文）
 // @author       LinLei0102
 // @license      MIT
