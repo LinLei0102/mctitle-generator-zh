@@ -12,12 +12,20 @@
 
 ## 一键安装
 
-**脚本猫（ScriptCat）** · 装好扩展后打开下面任意一个链接，脚本猫会弹出安装页：
+**脚本猫（ScriptCat）** · 装好扩展后打开下面任意一个链接，脚本猫会弹出安装页，点「安装」即可：
 
-- jsDelivr（推荐，国内快）：`https://cdn.jsdelivr.net/gh/LinLei0102/mctitle-generator-zh@main/dist/mctitle-zh.user.js`
-- GitHub Raw：`https://raw.githubusercontent.com/LinLei0102/mctitle-generator-zh/main/dist/mctitle-zh.user.js`
+| 线路 | 链接 |
+|---|---|
+| 国内镜像（推荐） | `https://ghproxy.net/https://raw.githubusercontent.com/LinLei0102/mctitle-generator-zh/main/dist/mctitle-zh.user.js` |
+| GitHub Raw | `https://raw.githubusercontent.com/LinLei0102/mctitle-generator-zh/main/dist/mctitle-zh.user.js` |
+| jsDelivr | `https://cdn.jsdelivr.net/gh/LinLei0102/mctitle-generator-zh@main/dist/mctitle-zh.user.js` |
+| 版本锁定（v1.1.0） | [Releases](https://github.com/LinLei0102/mctitle-generator-zh/releases/latest) 里的 `mctitle-zh.user.js` |
+
+镜像站只是转发 GitHub 的文件，脚本内容与仓库里的完全一致（可对比 [dist/mctitle-zh.user.js](dist/mctitle-zh.user.js) 的 SHA-256）。
 
 **Tampermonkey / Violentmonkey**：同样点上面的链接直接安装，或把 [dist/mctitle-zh.user.js](dist/mctitle-zh.user.js) 全文粘进「新建脚本」。
+
+脚本带 `@updateURL` / `@downloadURL`，指向仓库 main 分支的 dist 文件，之后词条更新可以自动检查升级。
 
 **只想看一眼效果**：打开网站 → F12 → Console → 粘入脚本全文 → 回车（刷新即失效）。
 
